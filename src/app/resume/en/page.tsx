@@ -27,13 +27,13 @@ const experience = [
     location: "Seoul, South Korea",
     roles: [
       {
-        title: "Problem Solver, Global New Business",
+        title: "Problem Solver, Global B2G (prev. Global New Business)",
         period: "Sep 2026 – Present",
       },
       { title: "AI Product Manager", period: "Apr 2026 – Sep 2026" },
     ],
     bullets: [
-      "Own Salary FYI end to end (web, app, community, admin), a hiring platform for Vietnamese IT talent: 10,000+ sign-ups, 14,000+ applications, and 30K MAU within 6 months of launch",
+      "Own Salary FYI end to end (web, app, community, admin), a hiring platform for Vietnamese IT talent: 10,000+ sign-ups, 15,000+ applications, and 30K MAU within 6 months of launch",
       "Found that users with a resume apply 79x more often; redefined the team KPI around it and raised resume visibility from 7.7% to 88.3%",
       "Redesigned sign-up with profiles pre-built from applicants' CVs: conversion 1.5% → 14.4%, talent pool 680 → 2,000 in one month",
       "Built the 8-step hiring pipeline in-house, including our own AI voice interview, cutting its projected cost from ~$20K/yr to ~$15/mo",

@@ -28,7 +28,6 @@ export default function Intro({ lang }: { lang: Lang }) {
                 PM입니다.
               </p>
               <p>
-                현재{" "}
                 <Link href="/experience/likelion" className="link text-ink">
                   멋쟁이사자처럼
                 </Link>
@@ -43,8 +42,9 @@ export default function Intro({ lang }: { lang: Lang }) {
                 </a>
                 를 맡아, 출시 6개월 만에{" "}
                 <span className="whitespace-nowrap">가입 10,000명+</span>,{" "}
-                <span className="whitespace-nowrap">채용 지원 14,000건+</span>을
-                만들었습니다. 이전에는{" "}
+                <span className="whitespace-nowrap">채용 지원 15,000건+</span>을
+                만들었습니다. 2027년부터는 미국의 한인 테크 인재가 한국에서 창업하도록 돕는 정부 지원 프로그램 K-Tech Pioneers를
+                운영합니다. 이전에는{" "}
                 <Link href="/experience/planfit" className="link text-ink">
                   Planfit
                 </Link>
@@ -69,11 +69,11 @@ export default function Intro({ lang }: { lang: Lang }) {
                 to launch, using AI to plan, build, and ship end to end.
               </p>
               <p>
-                Currently at{" "}
+                At{" "}
                 <Link href="/en/experience/likelion" className="link text-ink">
                   LIKELION
                 </Link>
-                , building{" "}
+                , I built{" "}
                 <a
                   href="https://salary-fyi.com/"
                   target="_blank"
@@ -83,8 +83,9 @@ export default function Intro({ lang }: { lang: Lang }) {
                   Salary FYI
                 </a>
                 , a hiring platform connecting Vietnamese IT talent with
-                Korean companies: 10,000+ sign-ups and 14,000+ job applications
-                within six months of launch. Previously improved paid
+                Korean companies: 10,000+ sign-ups and 15,000+ job applications
+                within six months of launch. Starting in 2027, I&apos;ll be
+                running K-Tech Pioneers, a government-backed program that helps Korean tech talent in the U.S. build startups in Korea. Previously improved paid
                 subscription conversion at{" "}
                 <Link href="/en/experience/planfit" className="link text-ink">
                   Planfit

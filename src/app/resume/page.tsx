@@ -60,7 +60,7 @@ export default function ResumePage() {
             <p className="text-[10.5px] text-[#222] leading-[1.55]">
               멋쟁이사자처럼에서 베트남 IT 인재 채용 플랫폼{" "}
               <strong>Salary FYI</strong>를 맡아 출시 6개월 만에{" "}
-              <strong>가입 10,000명+, 채용 지원 14,000건+</strong>을
+              <strong>가입 10,000명+, 채용 지원 15,000건+</strong>을
               만들었습니다. 입사 3일 차에 첫 MVP를 배포했고, 이전에는
               Planfit에서 70건 이상의 실험으로{" "}
               <strong>주간 결제 전환율을 75% 끌어올렸습니다.</strong>
@@ -76,7 +76,7 @@ export default function ResumePage() {
                   <h3 className="text-[14px] font-bold text-[#0f0f0f]">
                     멋쟁이사자처럼 LIKELION{" "}
                     <span className="text-[11px] font-medium text-[#444]">
-                      · 글로벌신사업본부 · 정규직
+                      · 글로벌B2G본부 · 정규직
                     </span>
                   </h3>
                   <span className="text-[10px] font-mono text-[#555] shrink-0">
@@ -85,13 +85,13 @@ export default function ResumePage() {
                 </div>
                 <p className="text-[10.5px] text-[#555] italic mb-1.5">
                   Problem Solver 2026.09 — 현재 · AI Product Manager
-                  2026.04 — 2026.09
+                  2026.04 — 2026.09 · 2026.12 글로벌신사업본부 → 글로벌B2G본부
                 </p>
                 <ul className="resume-ul">
                   <li>
                     <strong>Salary FYI 제품 전체 담당:</strong> 베트남 IT 인재
                     채용 플랫폼(웹·앱·커뮤니티·어드민). 출시 6개월 만에{" "}
-                    <strong>가입 10,000명+, 지원 14,000건+, MAU 3만</strong>
+                    <strong>가입 10,000명+, 지원 15,000건+, MAU 3만</strong>
                   </li>
                   <li>
                     <strong>KPI 재정의:</strong> 이력서 등록 유저의 지원율이

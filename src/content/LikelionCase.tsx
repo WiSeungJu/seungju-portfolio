@@ -19,8 +19,8 @@ export function likelionMetadata(lang: Lang): Metadata {
     title: lang === "ko" ? "멋쟁이사자처럼 Problem Solver" : { absolute: "LIKELION — Problem Solver | Seungju WI" },
     description: pick(
       lang,
-      "위승주의 멋쟁이사자처럼 글로벌신사업본부 경력. 베트남 IT 인재 채용 플랫폼 Salary FYI 제품 전체 담당, 출시 6개월 만에 가입 10,000명+·채용 지원 14,000건+. 채용 업무 자동화, K-Tech College, 애니멀리그.",
-      "Seungju WI at LIKELION's Global New Business division: owned Salary FYI, a hiring platform for Vietnamese IT talent, reaching 10,000+ sign-ups and 14,000+ job applications within 6 months of launch. Hiring automation, K-Tech College, and Animal League."
+      "위승주의 멋쟁이사자처럼 경력(글로벌신사업본부, 2026년 12월부터 글로벌B2G본부). 베트남 IT 인재 채용 플랫폼 Salary FYI 제품 전체 담당, 출시 6개월 만에 가입 10,000명+·채용 지원 15,000건+. 채용 업무 자동화, K-Tech College, 애니멀리그.",
+      "Seungju WI at LIKELION (Global New Business, then Global B2G from Dec 2026): owned Salary FYI, a hiring platform for Vietnamese IT talent, reaching 10,000+ sign-ups and 15,000+ job applications within 6 months of launch. Hiring automation, K-Tech College, and Animal League."
     ),
     alternates: alternatesFor(lang, PATH),
     ...(lang === "en" ? { openGraph: { locale: "en_US" } } : {}),
@@ -35,7 +35,7 @@ export default function LikelionCase({ lang }: { lang: Lang }) {
       path={PATH}
       back={{ label: "Experience", href: "/#experience" }}
       title={t("멋쟁이사자처럼", "LIKELION")}
-      subtitle={t("글로벌신사업본부", "Global New Business")}
+      subtitle={t("글로벌신사업본부 → 글로벌B2G본부", "Global New Business → Global B2G")}
       summary={t(
         "입사 3일 차에 첫 MVP를 배포하고, 4개월간 제품 5개 이상을 단독으로 기획·개발·출시",
         "Shipped the first MVP on day 3 and planned, built, and launched 5+ products solo in 4 months"
@@ -65,8 +65,8 @@ export default function LikelionCase({ lang }: { lang: Lang }) {
         <Prose>
           <p>
             {t(
-              "AI Product Manager로 시작해 현재 Problem Solver. 입사 3일 차에 첫 MVP 배포, 4개월간 제품 5개 이상을 단독으로 기획·개발·출시. 2026년 9월부터 애니멀리그 공개 플랫폼 PM 담당(2026.11 런칭).",
-              "Joined as AI Product Manager, now Problem Solver. Shipped the first MVP on day 3 and planned, built, and launched 5+ products solo in 4 months. Since Sep 2026, also PM for the Animal League public platform (launched Nov 2026)."
+              "AI Product Manager로 시작해 현재 Problem Solver. 입사 3일 차에 첫 MVP 배포, 4개월간 제품 5개 이상을 단독으로 기획·개발·출시. 2026년 9월부터 애니멀리그 공개 플랫폼 PM 담당(2026.11 런칭). 2026년 12월 글로벌B2G본부로 이동, 2027년부터 미국의 한인 테크 인재가 한국에서 창업하도록 돕는 정부 지원 프로그램 K-Tech Pioneers 운영 담당.",
+              "Joined as AI Product Manager, now Problem Solver. Shipped the first MVP on day 3 and planned, built, and launched 5+ products solo in 4 months. Since Sep 2026, also PM for the Animal League public platform (launched Nov 2026). Moved to the Global B2G division in Dec 2026; from 2027, running K-Tech Pioneers, a government-backed program that helps Korean tech talent in the U.S. build startups in Korea."
             )}
           </p>
         </Prose>
@@ -84,7 +84,10 @@ export default function LikelionCase({ lang }: { lang: Lang }) {
             },
             {
               label: t("소속", "Team"),
-              value: t("글로벌신사업본부 · 서울", "Global New Business · Seoul"),
+              value: t(
+                "글로벌B2G본부(2026.12~) · 이전 글로벌신사업본부 · 서울",
+                "Global B2G (since Dec 2026) · previously Global New Business · Seoul"
+              ),
             },
             {
               label: t("담당 제품", "Products"),
@@ -129,7 +132,7 @@ export default function LikelionCase({ lang }: { lang: Lang }) {
             "A hiring platform connecting Vietnamese IT talent with Korean companies, built around verified salary data. **Owned the whole product**: web, mobile app, community, and admin dashboard."
           )}
           result={{
-            value: t("지원 14,000+", "14,000+"),
+            value: t("지원 15,000+", "15,000+"),
             label: t(
               "채용 공고 지원 · 출시 6개월 만에",
               "Job applications · within 6 months of launch"
@@ -142,7 +145,7 @@ export default function LikelionCase({ lang }: { lang: Lang }) {
                 { value: t("12.4만", "124K"), label: t("방문 세션", "Sessions") },
                 { value: "10,000+", label: t("가입자 (명)", "Sign-ups") },
                 { value: "6,600+", label: t("이력서 등록 (건)", "Resumes registered") },
-                { value: "14,000+", label: t("채용 공고 지원 (건)", "Job applications") },
+                { value: "15,000+", label: t("채용 공고 지원 (건)", "Job applications") },
               ]}
             />
           }
